@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('img/pexels-catiamatos-1072179.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 50%;
+    min-height: 30vh;
+    margin: 10% auto; /* Center horizontally */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-image: url('img/bg.jpg');
+    background-size: cover;
+    border: 5px solid red;
+    border-radius: 20px;
+    position: relative;
+    z-index: 5;
+}
+
+input {
+    width: 80%;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 16px;
+    background-image: url('img/in.png');
+    background-size: cover;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+    padding: 0 10px;
+}
+
+button {
+    width: 80%;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    background-image: url('img/pexels-catiamatos-1072179.jpg');
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+input:hover {
+    background-color: rgb(234, 75, 54);
+    background-image: none; /* Avoid conflict */
+}
+
+button:hover {
+    background-color: rgb(234, 218, 42);
+    color: black;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(222, 66, 66, 0.6);
+}
+
+/* Error & Result Styling (add this for better UX) */
+#error {
+    color: white;
+    background: rgba(255, 0, 0, 0.7);
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-align: center;
+    width: 80%;
+    display: none;
+}
+
+#error.show {
+    display: block;
+}
+
+#poster {
+    margin-top: 20px;
+    max-width: 200px;
+    border-radius: 10px;
+    display: none;
+}
+
+#poster.show {
+    display: block;
+}
+
+#info {
+    margin-top: 20px;
+    color: white;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 15px;
+    border-radius: 10px;
+    width: 80%;
+    display: none;
+}
+
+#info.show {
+    display: block;
+}
